@@ -1,0 +1,8 @@
+APPLICATION : BANKING SYSTEM
+
+LIST OF SPRINTS:
+		1.CHECK_BALANCE
+		2.DEPOSIT
+		3.WITHDRAW
+
+JIRA LINK : https://sriramps2004.atlassian.net/jira/software/projects/BS/summary?atlOrigin=eyJpIjoiYzNlMzVmOTFkNzA3NGI0N2E1ZjI0MjhjZDQyMWJlNzAiLCJwIjoiaiJ9
